@@ -6,7 +6,7 @@
 
 I build production-focused machine learning and generative AI solutions, from data preparation and model evaluation through API integration and cloud deployment. My experience spans financial services, predictive analytics, document intelligence, and multi-agent workflows.
 
-[Portfolio](https://nikhilreddi02.github.io/nikhilreddi02/) · [LinkedIn](https://www.linkedin.com/in/nikhil-mittapally-68605224b) · [Email](mailto:nikhilreddy1887@gmail.com)
+[Portfolio](https://nikhilreddi02.github.io/nikhilreddi02/) · [GitHub](https://github.com/nikhilreddi02) · [LinkedIn](https://www.linkedin.com/in/nikhil-mittapally-68605224b) · [Email](mailto:nikhilreddy1887@gmail.com)
 
 ## What I work on
 
@@ -25,6 +25,12 @@ I build production-focused machine learning and generative AI solutions, from da
 
 - M.S. in Information Systems, Saint Louis University
 - B.Tech. in Artificial Intelligence, Vignana Bharathi Institute of Technology
+
+## Selected projects
+
+- **AI Operations Intelligence Platform:** AI-powered incident classification and root-cause analysis for 25,000+ production events using Python, scikit-learn, Sentence Transformers, UMAP, and HDBSCAN.
+- **Online Voting Using Minuate Algorithm:** Secure fingerprint-based voting system using the Minuate algorithm for consensus building.
+- **Data Visualization Dashboard:** Interactive dashboard for visualizing key performance metrics and supporting decision-making.
 
 ## Portfolio
 
